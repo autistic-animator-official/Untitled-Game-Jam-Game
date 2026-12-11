@@ -1,6 +1,7 @@
 import pygame
+from pygame import mixer
 
-#button class MUCH IMPORTAN
+# button class MUCH IMPORTAN
 
 class Button():
       def __init__(self, x, y, image):
@@ -13,11 +14,12 @@ class Button():
         action = False
         pos = pygame.mouse.get_pos()
 
-        #check mouseover and clicced konditions
+        # check mouseover and clicced konditions
         if self.rect.collidepoint(pos):
              if pygame.mouse.get_pressed()[0] == 1 and self.clicked == False:
                   self.clicked = True
                   action = True
+                  mixer.music.stop()
 
         if pygame.mouse.get_pressed()[0] == 0:
              self.clicked = False
