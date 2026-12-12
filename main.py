@@ -20,9 +20,11 @@ menu_theme = Path(__file__).parent / "assets/Menu Theme.mp3"
 
 play_btn = Path(__file__).parent / "assets/play_button.png"
 exitr_btn = Path(__file__).parent / "assets/exit_button.png"
+icon_file = Path(__file__).parent / "assets/enemy_sprite.png"
 
 window_surface = pygame.display.set_mode((1280, 768))
-pygame.display.set_caption("Placeholder Title")
+pygame.display.set_caption("Crappy Game Jam Game that I couldn't fisnish yet")
+pygame.display.set_icon(icon_file)
 
 stbn = pygame.image.load(play_btn).convert_alpha()
 ebtn = pygame.image.load(exitr_btn).convert_alpha()
